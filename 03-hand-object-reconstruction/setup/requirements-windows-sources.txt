@@ -1,0 +1,11 @@
+# --no-deps --no-build-isolation으로 원본의 과거 의존성 지정을 적용하지 않고 설치한다.
+chumpy @ git+https://github.com/mattloper/chumpy.git@580566eafc9ac68b2614b64d6f7aaa84eebb70da
+manopth @ git+https://github.com/hassony2/manopth.git@4f1dcad1201ff1bfca6e065a85f0e3456e1aa32b
+# PyPI 동명의 utils3d를 쓰지 않는다. SAM3D/MoGe-3의 별도 이름 공간을 모두 설치한다.
+utils3d @ git+https://github.com/EasternJournalist/utils3d.git@3913c65d81e05e47b9f367250cf8c0f7462a0900
+utils3d_moge @ git+https://github.com/EasternJournalist/utils3d-moge.git@62f09d58509485564e24d5d9f6aac9ee9ebc0c37
+flex-gemm @ git+https://github.com/JeffreyXiang/FlexGEMM.git@b2fadb29d41846c7981ade6801ffc689fae119cf
+-e ./submodules/sam3
+-e ./submodules/moge
+-e ./submodules/haptic
+-e ./submodules/sam3d

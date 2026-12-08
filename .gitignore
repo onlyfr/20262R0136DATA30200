@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+cache/
+data/
+output/
+outputs/
+results/
+checkpoints/
+mano_models/
+submodules/
+*.pkl

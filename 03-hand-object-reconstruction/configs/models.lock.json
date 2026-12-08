@@ -1,0 +1,27 @@
+{
+  "haptic": {
+    "url": "https://github.com/JudyYe/haptic.git",
+    "path": "submodules/haptic",
+    "commit": "f9362c1bdf2c1ea2bfa695be2d4e6f362371e7df"
+  },
+  "moge": {
+    "url": "https://github.com/microsoft/MoGe.git",
+    "path": "submodules/moge",
+    "commit": "74fbce054ebed49800de42d0ad0e83495065719a"
+  },
+  "sam3": {
+    "url": "https://github.com/facebookresearch/sam3.git",
+    "path": "submodules/sam3",
+    "commit": "f1647e8d0c1d280991f4d1b7d974c2704537fe66"
+  },
+  "sam3d": {
+    "url": "https://github.com/facebookresearch/sam-3d-objects.git",
+    "path": "submodules/sam3d",
+    "commit": "f91db411c50efee93d8db7aeb323885650f6f722"
+  },
+  "foundationpose": {
+    "url": "https://github.com/NVlabs/FoundationPose.git",
+    "path": "submodules/foundationpose",
+    "commit": "a1b694b83e633c2cb6115b9063d940a687759392"
+  }
+}

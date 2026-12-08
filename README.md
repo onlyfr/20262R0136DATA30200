@@ -1,1 +1,9 @@
-# 20262R0136DATA30200
+# DATA302 기초컴퓨터비전이론및응용
+
+2026학년도 2학기 과제 세 편의 최종 제출 코드다. 카메라 보정에서 시작해 여러 시점의 3D 구조를 복원하고, 기말 프로젝트에서는 단안 RGB 영상 속 손과 물체의 움직임을 추정한다.
+
+| 과제 | 구현 내용 |
+|---|---|
+| [01 · Camera Calibration](01-camera-calibration/) | 체커보드 코너 검출, Zhang 보정과 OpenCV 보정 비교 |
+| [02 · Structure from Motion](02-structure-from-motion/) | 프레임 간 특징점 매칭, 카메라 궤적 및 점군 복원 |
+| [03 · Hand–Object Reconstruction](03-hand-object-reconstruction/) | 손·물체 궤적 공동 최적화, 최종 공식 점수 83.18 |

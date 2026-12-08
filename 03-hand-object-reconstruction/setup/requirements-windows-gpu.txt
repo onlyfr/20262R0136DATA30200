@@ -1,0 +1,14 @@
+# Python 3.12 x64 / torch 2.8.0+cu128 전용.
+# --no-deps로 설치한다. Python 의존성은 requirements-windows.txt에 포함했다.
+xformers==0.0.32.post2
+triton-windows==3.4.0.post20
+warp-lang==1.9.1
+spconv-cu126==2.3.8
+cumm-cu126==0.7.11
+gsplat==1.5.3
+# NVIDIA 공식 Windows 휠
+kaolin @ https://nvidia-kaolin.s3.us-east-2.amazonaws.com/torch-2.8.0_cu128/kaolin-0.18.0-cp312-cp312-win_amd64.whl
+# MiroPsota 제공 제3자 빌드. PyTorch3D 공식 배포가 아니다.
+pytorch3d @ https://github.com/MiroPsota/torch_packages_builder/releases/download/pytorch3d-0.7.8%2B5043d15/pytorch3d-0.7.8%2B5043d15pt2.8.0cu128-cp312-cp312-win_amd64.whl
+# 같은 빌더의 torch 2.8/cu128용 Windows 사전 컴파일 휠.
+nvdiffrast @ https://github.com/MiroPsota/torch_packages_builder/releases/download/nvdiffrast-0.4.0%2B253ac4f/nvdiffrast-0.4.0%2B253ac4fpt2.8.0cu128-cp312-cp312-win_amd64.whl

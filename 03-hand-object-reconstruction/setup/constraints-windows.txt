@@ -1,0 +1,17 @@
+# 후속 설치에서 공통 버전을 덮어쓰지 못하게 한다.
+# 전체 의존성 lock은 아니다. 실제 확정 버전은 설치 후 pip freeze로 저장한다.
+torch==2.8.0
+torchvision==0.23.0
+torchaudio==2.8.0
+numpy==1.26.4
+opencv-python==4.11.0.86
+opencv-python-headless==4.11.0.86
+matplotlib==3.8.4
+pandas==2.2.3
+scipy==1.15.3
+setuptools==80.9.0
+xformers==0.0.32.post2
+triton-windows==3.4.0.post20
+kaolin==0.18.0
+spconv-cu126==2.3.8
+cumm-cu126==0.7.11
