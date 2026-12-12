@@ -1,6 +1,6 @@
 # Camera Calibration
 
-체커보드 사진에서 코너를 검출하고, 같은 대응점으로 Zhang 보정과 OpenCV 보정을 실행한다.
+Checkerboard 이미지에서 corner를 검출한 뒤, 동일한 2D–3D correspondences를 사용해 Zhang 방식과 OpenCV의 camera calibration 결과를 비교한다.
 
 이 폴더에서 다음 명령을 실행한다. 사진은 data/images/에 준비한다.
 
@@ -10,4 +10,4 @@ python code/main.py --stage zhang
 python code/main.py --stage opencv
 ```
 
-검출한 대응점과 보정 결과는 output/에 저장된다.
+검출한 corner 좌표와 calibration 결과는 output/에 저장된다.
