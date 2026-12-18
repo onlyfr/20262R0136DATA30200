@@ -10,6 +10,10 @@
 
 ## 기말 프로젝트 복원 결과
 
+| `easy_01` · Front View | `hard_02` · Front View |
+|:---:|:---:|
+| <img src="03-hand-object-reconstruction/assets/easy_01-front.gif" width="420" alt="빨간 상자를 잡아 돌리고 놓는 오른손"> | <img src="03-hand-object-reconstruction/assets/hard_02-front.gif" width="420" alt="파란 물체를 들어 돌리는 오른손"> |
+
 | 원본 RGB | MoGe Point Cloud | Hand–Object Reconstruction |
 |:---:|:---:|:---:|
 | <img src="03-hand-object-reconstruction/assets/easy_02-rgb.jpg" width="320" alt="탁구채를 든 오른손이 보이는 원본 frame"> | <img src="03-hand-object-reconstruction/assets/easy_02-depth-cloud.png" width="320" alt="MoGe depth map에서 복원한 point cloud"> | <img src="03-hand-object-reconstruction/assets/easy_02-front.png" width="320" alt="복원한 오른손과 탁구채 mesh의 정면 렌더링"> |
